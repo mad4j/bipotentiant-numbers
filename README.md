@@ -5,10 +5,10 @@ Definition (Bipotentiant Numbers).
 Let $n$ be a positive integer with decimal representation
 
 ```math
-n = d_{k-1}d_{k-2}\dots d_1d_0,
+n = \sum_{j=0}^{k-1} d_j \cdot 10^{j},
 ```
 
-where $`d_0`$ is the units digit and $`d_{k-1} \neq 0`$. Define
+where $`d_j \in \{0, 1, \dots, 9\}`$ are its digits, $`d_0`$ is the units digit and $`d_{k-1} \neq 0`$. Define
 
 ```math
 S(n) = \sum_{j=0}^{k-1} d_j^{\,j+1}
