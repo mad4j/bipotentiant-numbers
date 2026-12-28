@@ -1,4 +1,4 @@
-# bipotentiant-numbers
+# Bipotentiant Numbers
 
 Definition (Bipotentiant Numbers).
 
